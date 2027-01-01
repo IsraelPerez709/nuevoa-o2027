@@ -1,0 +1,15 @@
+CÓMO AGREGAR TU CANCIÓN FAVORITA (OPCIONAL)
+===========================================
+
+El proyecto está configurado para buscar automáticamente el archivo:
+  assets/musica.mp3
+
+1. Copia tu canción en formato MP3 dentro de esta carpeta "assets/"
+   y renómbrala exactamente como:  musica.mp3
+
+2. Cuando subas el proyecto a GitHub Pages (o lo abras en vivo),
+   al presionar "TE DESEO LO MEJOR · PULSA AQUÍ" o la estrella dorada (★)
+   sonará tu canción en bucle.
+
+Si no colocas ningún archivo MP3, la página reproducirá automáticamente
+una melodía ambiental suave de piano generada en el navegador (sin errores).
